@@ -1,0 +1,48 @@
+# ----------------------------------------
+# Python
+# ----------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# Byte-compiled / optimized files
+*.egg-info/
+.eggs/
+
+# Build directories
+build/
+dist/
+
+# ----------------------------------------
+# LangChain / Vector DB
+# ----------------------------------------
+chroma_db/
+chroma_db/*
+
+# Temporary files
+*.tmp
+*.cache/
+
+# ----------------------------------------
+# OS files
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------------------
+# Ollama (optional — prevents large model files)
+# Uncomment if you don’t want to track Ollama downloads
+# ~/.ollama/
